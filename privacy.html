@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Studio — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0 auto; max-width:760px; padding:32px 20px 64px;
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans","Noto Sans CJK SC",sans-serif;
+         color:#111; background:#fff; }
+  h1 { font-size:28px; margin:0 0 6px; letter-spacing:-.02em; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  .meta { color:#666; font-size:14px; margin:0 0 28px; }
+  .lead { font-size:17px; background:#f4f6f9; border-radius:12px; padding:16px 18px; }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  table { border-collapse:collapse; width:100%; font-size:15px; margin:12px 0; }
+  th,td { border:1px solid #ddd; padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#f6f7f9; }
+  a { color:#0a63d6; }
+  .lang { font-size:14px; margin-bottom:18px; }
+  hr.split { border:0; border-top:1px solid #e3e3e3; margin:56px 0 40px; }
+  @media (prefers-color-scheme: dark) {
+    body { color:#eee; background:#111; }
+    .lead { background:#1b1f26; }
+    .meta { color:#9aa0a6; }
+    th { background:#1b1f26; }
+    th,td { border-color:#333; }
+    hr.split { border-top-color:#333; }
+    a { color:#7cb3ff; }
+  }
+</style>
+</head>
+<body>
+
+<div class="lang"><a href="#zh">简体中文 ↓</a></div>
+
+<h1>Local Studio — Privacy Policy</h1>
+<p class="meta">Applies to Local Studio (Bundle ID <code>com.xingranxu.localstudio</code>) · Last updated: 31 December 2026 · Effective: 31 December 2026</p>
+
+<p class="lead">“Not touching your data” is the product premise, not a feature. Local Studio has no network access for generation, no account, no analytics and no ads. Your prompts and the images you generate exist only on your device.</p>
+
+<h2>1. We collect no personal information</h2>
+<p>There is no sign-up or login. The app does not read your name, phone number, email, contacts, location, or device identifiers (IDFA/IDFV). It bundles no third-party analytics, crash-reporting or advertising SDK. As a result, the app never shows a tracking (ATT) prompt.</p>
+
+<h2>2. The app makes no network requests for generation</h2>
+<p>The model weights and vocabulary ship inside the app, and the whole sampling process runs on the device. Prompts, negative prompts and results are never uploaded to any server, and there is no cloud moderation step — because there is no cloud.</p>
+<p>The only networked behaviour is the in-app purchase: buying and restoring are handled by iOS and the App Store. The app only reads the unlocked/entitlement state from the system; it never sees your payment details.</p>
+
+<h2>3. How prompts and images are stored</h2>
+<p>Generated images are written to the app’s own sandbox at <code>Documents/StudioImages</code>; the gallery shows the most recent 30. Prompts are used only for the current generation and are not persisted.</p>
+<p>Deleting the app deletes those images. If you have iCloud Backup enabled in system settings, app data may be included in your device backup and stored in your personal iCloud account — that is Apple’s system behaviour; the app cannot read or influence it.</p>
+
+<h2>4. Photo library access is only for “Save to Photos”</h2>
+<p>The app writes one image to your library only when you tap “Save to Photos” on a result (<code>NSPhotoLibraryAddUsageDescription</code>, add-only). It never reads your existing photos and never writes in the background.</p>
+
+<h2>5. Trial and purchase state</h2>
+<p>The start time of the 24-hour trial is stored locally (once in the Keychain and once in local preferences; the earlier of the two is used so that reinstalling cannot reset the clock). It contains no personally identifying information. Purchase receipts are managed by the App Store; the app does not store transaction details.</p>
+
+<h2>6. Children’s privacy</h2>
+<p>The app collects no user information and offers no upload, sharing or social features, so there is no data collection directed at children. Generative models can still produce content unsuitable for minors; please use the App Store age rating accordingly.</p>
+
+<h2>7. Your rights</h2>
+<p>Because the app holds none of your personal data, there is no data access, correction, export or deletion request to file. To erase everything on the device, delete the app. To also clear the residual trial timestamp, delete the app, restart the device, then reinstall.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>If a future version introduces anything that requires networking or data collection (for example model downloads or cloud sync), it will be announced in the release notes and enabled only with your consent, and this page will be updated at the same time.</p>
+
+<h2>9. Contact</h2>
+<p>Privacy questions: <a href="mailto:xingranxu@icloud.com">xingranxu@icloud.com</a>. We reply within 7 business days.</p>
+
+<h2>App Store privacy label — reference</h2>
+<table>
+<tr><th>Data type</th><th>Collected</th><th>Note</th></tr>
+<tr><td>Contact info</td><td>No</td><td>No account system</td></tr>
+<tr><td>User content (images, prompts)</td><td>No</td><td>Stored on device only, never uploaded</td></tr>
+<tr><td>Identifiers</td><td>No</td><td>No IDFA/IDFV use</td></tr>
+<tr><td>Usage data / diagnostics</td><td>No</td><td>No analytics or crash SDK</td></tr>
+<tr><td>Purchases</td><td>No (app side)</td><td>Handled by Apple; app reads unlock state only</td></tr>
+<tr><td>Tracking</td><td>No</td><td>No cross-app or cross-site tracking</td></tr>
+</table>
+
+<hr class="split">
+
+<h1 id="zh">本地画师 — 隐私政策</h1>
+<p class="meta">适用应用：本地画师（Local Studio，Bundle ID <code>com.xingranxu.localstudio</code>）· 最后更新：2026 年 12 月 31 日 · 生效日期：2026 年 12 月 31 日</p>
+
+<p class="lead">本地画师把“不碰你的数据”当作产品前提：出图不联网、无账号、无统计、无广告，提示词与生成的图片只存在于你的设备上。</p>
+
+<h2>1. 我们不收集任何个人信息</h2>
+<p>本 App 不需要注册或登录，不读取你的姓名、手机号、邮箱、通讯录、位置、设备标识符（IDFA/IDFV），也没有接入任何第三方统计、崩溃上报或广告 SDK，因此不会出现“追踪”授权弹窗。</p>
+
+<h2>2. 出图过程不发起网络请求</h2>
+<p>模型权重与词表随安装包一同提供，出图全程在本机完成，提示词、反向提示词与生成结果不会上传到任何服务器，也不存在“云端审核”环节。唯一涉及网络的行为是 App 内购买：购买与恢复由 iOS 系统与 App Store 完成，本 App 只读取“是否已解锁”的状态，不接触你的支付信息。</p>
+
+<h2>3. 提示词与图片如何保存</h2>
+<p>生成的图片保存在本 App 沙盒内的 <code>Documents/StudioImages</code>，最多显示最近 30 张；提示词仅用于当前这次生成，不做持久化存储。删除本 App 会一并删除这些图片。若你在系统设置中开启了 iCloud 备份，App 数据可能随设备备份存入你的个人 iCloud 账户——这属于 Apple 的系统行为，本 App 无法读取也无法干预。</p>
+
+<h2>4. 相册权限只用于“保存到相册”</h2>
+<p>只有当你点按某张图片选择“保存到相册”时，本 App 才会写入一张图片（<code>NSPhotoLibraryAddUsageDescription</code>，仅新增权限）。本 App 不会读取你已有的照片，也不会在后台写入。</p>
+
+<h2>5. 试用与购买状态</h2>
+<p>24 小时试用的起始时间保存在本机（Keychain 与本地偏好各存一份，取更早的时间，以防重装后重新计时），其中不含任何个人身份信息；购买凭证由 App Store 管理，本 App 不保存交易明细。</p>
+
+<h2>6. 儿童隐私</h2>
+<p>本 App 不收集任何用户信息，也不提供上传、分享或社交功能。但生成式模型可能产生不适合未成年人的内容，请配合 App Store 年龄分级使用。</p>
+
+<h2>7. 你的权利</h2>
+<p>由于本 App 不持有你的任何个人数据，不存在需要申请的查询、更正、导出、删除流程。若要清除本机全部数据，删除 App 即可；如需清掉残留的试用时间记录，可在删除 App 后重启设备再重装。</p>
+
+<h2>8. 政策变更</h2>
+<p>若后续版本引入任何需要联网或收集数据的功能，我们会在更新说明中明确告知，并在你确认后才启用，同时同步更新本页面。</p>
+
+<h2>9. 联系方式</h2>
+<p>隐私相关咨询：<a href="mailto:xingranxu@icloud.com">xingranxu@icloud.com</a>，7 个工作日内回复。</p>
+
+<p style="margin-top:36px"><a href="./support.html">Support / 技术支持 →</a></p>
+
+</body>
+</html>
