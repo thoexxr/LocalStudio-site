@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Studio — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0 auto; max-width:760px; padding:32px 20px 64px;
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans","Noto Sans CJK SC",sans-serif;
+         color:#111; background:#fff; }
+  h1 { font-size:28px; margin:0 0 6px; letter-spacing:-.02em; }
+  h2 { font-size:19px; margin:30px 0 8px; }
+  .meta { color:#666; font-size:14px; margin:0 0 26px; }
+  .lead { font-size:17px; background:#f4f6f9; border-radius:12px; padding:16px 18px; }
+  .q { font-weight:600; margin:20px 0 4px; }
+  .a { margin:0 0 4px; }
+  ul { padding-left:22px; } li { margin:6px 0; }
+  a { color:#0a63d6; }
+  .lang { font-size:14px; margin-bottom:18px; }
+  hr.split { border:0; border-top:1px solid #e3e3e3; margin:56px 0 40px; }
+  code { background:#f1f2f4; padding:1px 5px; border-radius:4px; }
+  @media (prefers-color-scheme: dark) {
+    body { color:#eee; background:#111; }
+    .lead { background:#1b1f26; } .meta { color:#9aa0a6; }
+    hr.split { border-top-color:#333; } a { color:#7cb3ff; }
+    code { background:#222; }
+  }
+</style>
+</head>
+<body>
+
+<div class="lang"><a href="#zh">简体中文 ↓</a></div>
+
+<h1>Local Studio — Support</h1>
+<p class="meta">Offline AI image generation for iPhone · Version 1.0 · Bundle ID <code>com.xingranxu.localstudio</code></p>
+
+<p class="lead">Need help, found a bug, or want a refund? Email <a href="mailto:xingranxu@icloud.com">xingranxu@icloud.com</a> and include your iPhone model and iOS version. We usually reply within 1–2 business days.</p>
+
+<h2>Quick answers</h2>
+
+<p class="q">How long does one image take?</p>
+<p class="a">On iPhone 12 and newer the 12-step preset usually finishes in well under a minute; the 30-step preset takes roughly two to three minutes. The first generation after launch is the slowest because the 822 MB UNet has to be loaded into memory.</p>
+
+<p class="q">Does it work without internet?</p>
+<p class="a">Yes. The model ships inside the app. Generation works in airplane mode. The only thing that needs a connection is buying or restoring the in-app purchase, which is handled by the App Store.</p>
+
+<p class="q">What is the free trial?</p>
+<p class="a">Everything is unlocked for 24 hours from your first launch. After that, a single one-time purchase unlocks the app permanently. There is no subscription and nothing renews automatically. You can see the remaining time at the top of the home screen.</p>
+
+<p class="q">I reinstalled and the trial did not come back.</p>
+<p class="a">That is intended: the trial start time is stored in the Keychain so that reinstalling cannot reset it. If you already purchased, tap “Restore Purchase” on the paywall.</p>
+
+<p class="q">Where are my images?</p>
+<p class="a">They stay inside the app sandbox and only the most recent 30 are shown. Tap an image and choose “Save to Photos” to keep it in your library. Deleting the app deletes the in-app gallery.</p>
+
+<p class="q">Which iPhone models are supported?</p>
+<p class="a">iOS 18 or later. Generation runs on the Neural Engine when available and falls back to CPU otherwise. Devices with 4 GB of RAM or more are recommended for the 30-step preset.</p>
+
+<p class="q">Can I use the images commercially?</p>
+<p class="a">The bundled model is Stable Diffusion 1.5 under CreativeML OpenRAIL-M, which permits commercial use subject to its use-based restrictions. Generating illegal, infringing or harmful content is prohibited. The full licence is readable in the app under About → Model &amp; Open-Source Licences.</p>
+
+<h2>Refunds</h2>
+<p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>; we cannot issue refunds directly.</p>
+
+<h2>Legal</h2>
+<ul>
+  <li><a href="./privacy.html">Privacy Policy</a></li>
+</ul>
+<p>Terms of Use, Copyright and Model Licence are readable inside the app under About.</p>
+
+<hr class="split">
+
+<h1 id="zh">本地画师 — 技术支持</h1>
+<p class="meta">iPhone 离线 AI 绘图 · 版本 1.0 · Bundle ID <code>com.xingranxu.localstudio</code></p>
+
+<p class="lead">需要帮助、遇到问题或想退款？发邮件到 <a href="mailto:xingranxu@icloud.com">xingranxu@icloud.com</a>，并附上你的 iPhone 型号与 iOS 版本。通常 1–2 个工作日内回复。</p>
+
+<h2>常见问题</h2>
+
+<p class="q">出一张图要多久？</p>
+<p class="a">iPhone 12 及以后的机型，12 步预设一般不到一分钟；30 步约两到三分钟。每次启动后的第一张最慢，因为要把 822 MB 的 UNet 权重载入内存。</p>
+
+<p class="q">不联网能用吗？</p>
+<p class="a">能。模型随安装包提供，飞行模式下也能正常出图。唯一需要网络的是购买或恢复内购，由 App Store 处理。</p>
+
+<p class="q">免费试用怎么算？</p>
+<p class="a">从第一次打开起 24 小时内功能全开。到期后一次性买断永久解锁，没有订阅、不会自动续费。首页顶部会显示剩余时间。</p>
+
+<p class="q">我重装了，试用怎么没恢复？</p>
+<p class="a">这是有意设计：试用起点存在 Keychain 里，重装无法重置。如果已经购买，在付费墙点“恢复购买”。</p>
+
+<p class="q">生成的图片在哪？</p>
+<p class="a">图片保存在 App 沙盒内，最多显示最近 30 张。点开图片选择“保存到相册”即可存进相册。删除 App 会一并删除 App 内的作品。</p>
+
+<p class="q">支持哪些机型？</p>
+<p class="a">iOS 18 及以上。有 Neural Engine 时走 ANE，否则回退 CPU。30 步预设建议 4 GB 及以上内存的机型。</p>
+
+<p class="q">图片能商用吗？</p>
+<p class="a">内置模型为 Stable Diffusion 1.5，采用 CreativeML OpenRAIL-M：允许商用但附使用限制，禁止生成违法、侵权或危害他人的内容。完整许可见 App 内“关于 → 模型与开源许可”。</p>
+
+<h2>退款</h2>
+<p>交易由 Apple 处理，请在 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申请退款，我们无法直接退款。</p>
+
+<h2>法律条文</h2>
+<ul>
+  <li><a href="./privacy.html">隐私政策</a></li>
+</ul>
+<p>使用条款、版权声明与模型许可可在 App 内“关于”页阅读。</p>
+
+</body>
+</html>
